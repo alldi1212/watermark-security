@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+database/*.db
+database/*.sqlite*
+uploads/
+outputs/
+backups/
